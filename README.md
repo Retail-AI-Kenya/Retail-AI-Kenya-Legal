@@ -1,6 +1,8 @@
 # Retail AI Kenya Legal
 
-Public legal and policy documents for Retail AI Kenya.
+Welcome to the public legal documents site for Retail AI Kenya.
 
-Available documents:
+## Available Documents
 - [Privacy Policy](./privacy-policy.md)
+
+For privacy-related questions or requests, please use the contact details listed in the policy.
